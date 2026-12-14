@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Каталоги — Группа компаний КВИБ</title>
+  <meta name="description" content="Каталоги мебели КВИБ и Древпром 2026. Читайте на сайте или скачайте PDF.">
+  <link rel="icon" href="images/mark.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header><div class="wrap top">
+    <a class="brand" href="index.html"><img src="images/mark.png" alt=""><span><small>Группа компаний</small>КВИБ</span></a>
+    <nav id="primary" aria-label="Основное меню"><a href="index.html">Главная</a><a href="catalogs.html" aria-current="page">Каталоги</a><a href="contacts.html">Контакты</a></nav>
+    <a class="phone" href="tel:+74957296585"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H4a2 2 0 0 0-2 2c0 8.8 8.2 17 17 17a2 2 0 0 0 2-2v-3l-5-2-2.2 2.2a17 17 0 0 1-7-7L9 8 7 3Z"/></svg>+7 (495) 729-65-85</a>
+    <button id="menu" aria-label="Меню" aria-controls="primary" aria-expanded="false"><span></span><span></span></button>
+  </div></header>
+  <main><section class="library wrap">
+  <h1>Каталоги</h1>
+  <div class="books">
+    <article class="book">
+      <button class="stage" data-read="0" aria-label="Читать каталог КВИБ">
+        <span class="cover"><img src="catalogs/book0-0.webp" alt="Обложка каталога КВИБ"></span>
+      </button>
+      <div class="book-heading">
+        <h2>КВИБ</h2><p>21 стр. <span>·</span> PDF <span>·</span> 38,2 МБ</p>
+      </div>
+      <div class="book-actions">
+        <button class="button" data-read="0" aria-label="Читать КВИБ на сайте"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Читать</button>
+        <a class="button outline" href="catalogs/catalog-1.pdf" download="КВИБ.pdf" aria-label="Скачать PDF — КВИБ"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>Скачать PDF</a>
+      </div>
+    </article><article class="book">
+      <button class="stage" data-read="1" aria-label="Читать каталог Древпром 2026">
+        <span class="cover"><img src="catalogs/book1-0.webp" alt="Обложка каталога Древпром 2026"></span>
+      </button>
+      <div class="book-heading">
+        <h2>Древпром 2026</h2><p>68 стр. <span>·</span> PDF <span>·</span> 11,5 МБ</p>
+      </div>
+      <div class="book-actions">
+        <button class="button" data-read="1" aria-label="Читать Древпром 2026 на сайте"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>Читать</button>
+        <a class="button outline" href="catalogs/catalog-2.pdf" download="Древпром 2026.pdf" aria-label="Скачать PDF — Древпром 2026"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>Скачать PDF</a>
+      </div>
+    </article>
+  </div>
+</section>
+<dialog id="reader" aria-labelledby="publication">
+  <div class="bar">
+    <strong id="publication"></strong>
+    <div class="pager">
+      <button type="button" class="round" id="back" aria-label="Предыдущая страница" title="Предыдущая страница"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2m7-7-7 7 7 7"/></svg></button>
+      <label><input id="number" type="number" min="1" inputmode="numeric" aria-label="Номер страницы"> / <span id="total"></span></label>
+      <button type="button" class="round" id="forward" aria-label="Следующая страница" title="Следующая страница"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg></button>
+    </div>
+    <div class="actions">
+      <button type="button" class="round" id="smaller" aria-label="Уменьшить" title="Уменьшить"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/></svg></button>
+      <button type="button" class="round" id="bigger" aria-label="Увеличить" title="Увеличить"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></button>
+      <a class="round" id="download" download aria-label="Скачать PDF" title="Скачать PDF"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
+      <button type="button" class="round" id="exit" aria-label="Закрыть каталог" title="Закрыть каталог"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div>
+  <div class="paper" tabindex="0" aria-label="Страница каталога"><img alt=""></div>
+  <div id="reading-status" class="sr" role="status"></div>
+</dialog>
+<script type="application/json" id="books">[{"title":"КВИБ","file":"catalogs/catalog-1.pdf","pages":21,"prefix":"catalogs/book0-","mb":38.2},{"title":"Древпром 2026","file":"catalogs/catalog-2.pdf","pages":68,"prefix":"catalogs/book1-","mb":11.5}]</script></main>
+  <footer><div class="wrap">
+    <div class="foot"><a class="brand" href="index.html"><img src="images/mark.png" alt=""><span><small>Группа компаний</small>КВИБ</span></a><nav aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="catalogs.html" aria-current="page">Каталоги</a><a href="contacts.html">Контакты</a></nav><div><a class="phone" href="tel:+74957296585"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H4a2 2 0 0 0-2 2c0 8.8 8.2 17 17 17a2 2 0 0 0 2-2v-3l-5-2-2.2 2.2a17 17 0 0 1-7-7L9 8 7 3Z"/></svg>+7 (495) 729-65-85</a><a href="mailto:info@kvib-mebel.ru">info@kvib-mebel.ru</a></div></div>
+    <div class="copyright">© 2026 Группа компаний КВИБ</div>
+  </div></footer>
+</body></html>
